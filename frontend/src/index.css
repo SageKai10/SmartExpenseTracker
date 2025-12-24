@@ -1,0 +1,55 @@
+/* Tailwind CSS v4 - Import the framework */
+@import "tailwindcss";
+
+/* Custom CSS Variables for our theme */
+@theme {
+  /* Colors - Modern dark theme with accent */
+  --color-primary: #6366f1;      /* Indigo */
+  --color-primary-hover: #4f46e5;
+  --color-secondary: #22c55e;    /* Green for success */
+  --color-danger: #ef4444;       /* Red for delete */
+  --color-warning: #f59e0b;      /* Amber for pending */
+  
+  /* Background colors */
+  --color-bg-dark: #0f172a;      /* Slate 900 */
+  --color-bg-card: #1e293b;      /* Slate 800 */
+  --color-bg-hover: #334155;     /* Slate 700 */
+  
+  /* Text colors */
+  --color-text-primary: #f8fafc;   /* Slate 50 */
+  --color-text-secondary: #94a3b8; /* Slate 400 */
+  --color-text-muted: #64748b;     /* Slate 500 */
+  
+  /* Category colors */
+  --color-food: #f97316;        /* Orange */
+  --color-transport: #3b82f6;   /* Blue */
+  --color-shopping: #a855f7;    /* Purple */
+  --color-utilities: #14b8a6;   /* Teal */
+  --color-other: #6b7280;       /* Gray */
+}
+
+/* Base styles */
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-card);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bg-hover);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

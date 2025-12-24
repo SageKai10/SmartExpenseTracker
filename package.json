@@ -1,0 +1,32 @@
+{
+  "name": "smart-expense-tracker",
+  "version": "1.0.0",
+  "description": "Event-driven expense tracking system with OCR, built with TypeScript + React + LocalStack",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter backend dev & pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "worker": "pnpm --filter backend worker",
+    "init-aws": "pnpm --filter scripts init-aws",
+    "build": "pnpm --filter backend build && pnpm --filter frontend build",
+    "clean": "rimraf node_modules backend/node_modules frontend/node_modules scripts/node_modules"
+  },
+  "keywords": [
+    "expense-tracker",
+    "typescript",
+    "react",
+    "localstack",
+    "ocr",
+    "tesseract",
+    "aws",
+    "event-driven"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@9.15.1"
+}

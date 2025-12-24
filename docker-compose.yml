@@ -1,0 +1,24 @@
+# Optional: Use this if you prefer Docker over the LocalStack binary
+# Run with: docker-compose up -d
+
+services:
+  localstack:
+    image: localstack/localstack:latest
+    container_name: expense-tracker-localstack
+    ports:
+      - "4566:4566"           # LocalStack Gateway
+      - "4510-4559:4510-4559" # External services port range
+    environment:
+      - SERVICES=s3,sqs,dynamodb
+      - DEBUG=0
+      - PERSISTENCE=1
+      - DOCKER_HOST=unix:///var/run/docker.sock
+    volumes:
+      - "./volume:/var/lib/localstack"
+      - "/var/run/docker.sock:/var/run/docker.sock"
+    networks:
+      - expense-tracker-network
+
+networks:
+  expense-tracker-network:
+    driver: bridge
